@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senja Sky Courier — a golden-hour archipelago flight game</title>
+<meta name="description" content="Pilot a little mail plane over a sunset archipelago: thread eight glowing sky-rings between volcano islands, mind your fuel, then grease the landing on the island runway.">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #160f24; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+          background: radial-gradient(120% 90% at 50% 0%, #2b1a44 0%, #160f24 70%); }
+  canvas { display: block; box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(255,190,120,.25);
+           border-radius: 6px; cursor: crosshair; }
+  #fallback { color: #ffd9a8; font: 16px/1.5 system-ui, sans-serif; max-width: 34em; padding: 2em; display: none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="sky" width="1280" height="720" aria-label="Senja Sky Courier flight game canvas"></canvas>
+  <div id="fallback">Senja Sky Courier needs a desktop browser with canvas and JavaScript.
+  Fly with the arrow keys or WASD, throttle with Shift and Ctrl, land on the island runway.</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
